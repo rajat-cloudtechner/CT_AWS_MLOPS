@@ -1,0 +1,6 @@
+instance_id,instance_type,region,recommended_instance_type,recommended_ebs_gb
+i-0b48edc8520c91bde,t2.micro,us-east-1,m6i.large,30.0
+i-037f7840dbb9bf1e4,t2.micro,us-east-1,m6i.large,8.0
+i-025d3a60ce22139b2,t2.large,us-east-1,m6i.large,32.0
+i-05cece871a2a4c3be,t3.medium,us-east-1,t3.small,8.0
+i-0a5a03f42ac21d0bd,t2.large,us-east-1,m6i.large,8.0

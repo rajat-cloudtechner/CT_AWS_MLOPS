@@ -1,0 +1,1 @@
+Trained components:\n- classifier: yes\n- regressor : no\n
